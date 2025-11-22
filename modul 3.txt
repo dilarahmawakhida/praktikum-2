@@ -1,0 +1,6 @@
+﻿Build started at 21:48...
+1>------ Build started: Project: praktiku,, Configuration: Debug x64 ------
+1>praktiku,.cpp
+1>praktiku,.vcxproj -> C:\Users\HP\source\repos\praktiku,\x64\Debug\praktiku,.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 21:48 and took 04,918 seconds ==========
